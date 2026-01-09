@@ -1,4 +1,4 @@
-# Créez un tableau de bord dynamique avec Power BI
+# Créez un tableau de bord dynamique avec Power BI (suivi de projets)
 
 ## Contexte
 Projet réalisé dans le cadre du bootcamp Analyse de données d’OpenClassrooms, suivant un scénario de mission de conseil en ESN.  
